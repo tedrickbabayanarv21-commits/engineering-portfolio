@@ -1,0 +1,215 @@
+/* ==========================================================================
+   Engineering Survey Camp: page layout (projects/survey-camp.html)
+   Loaded after main.css and uses its design tokens (colours, fonts, gutter).
+   Linked with a ?v= version so browsers never pair new HTML with an old
+   cached copy of this file. Bump the version in the HTML after editing.
+   ========================================================================== */
+
+.sc { --sc-max: 75rem; --sc-gap: clamp(1.5rem, 0.75rem + 2.5vw, 3.5rem); }
+.sc-wrap {
+  width: 100%;
+  max-width: calc(var(--sc-max) + var(--gutter) * 2);   /* ~1200px content */
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Hero ------------------------------------------------------------------ */
+.sc-hero { padding-top: clamp(2rem, 1.25rem + 2.5vw, 3.5rem); }
+.sc-hero .crumbs { margin-bottom: 1.75rem; }
+.sc-hero .eyebrow { margin-bottom: 1rem; }
+.sc-title {
+  font-size: clamp(2.5rem, 1.6rem + 3vw, 4rem);          /* 40 → 64px; 48px+ on desktop */
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+.sc-sub {
+  margin-top: 1rem;
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+/* Compact horizontal metadata strip */
+.sc-meta {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin-top: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem);
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+.sc-meta > div { padding: 0.9rem 1rem 0.9rem 0; min-width: 0; }
+.sc-meta > div + div { padding-left: 1rem; border-left: 1px solid var(--line); }
+.sc-meta dt {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.sc-meta dd { margin: 0.3rem 0 0; font-size: 0.9375rem; font-weight: 500; line-height: 1.4; color: var(--ink); }
+
+/* Cover: wide landscape, capped at ~450px tall */
+.sc-cover { margin: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem) 0 0; }
+.sc-cover .media { aspect-ratio: 21 / 9; max-height: 450px; width: 100%; }
+
+/* Sections -------------------------------------------------------------- */
+.sc-section > .sc-wrap { padding-block: clamp(3.125rem, 2.5rem + 1.6vw, 4.125rem); }   /* 50 → 66px between sections */
+/* Divider between sections, aligned with the content column */
+.sc-section + .sc-section > .sc-wrap { background: linear-gradient(var(--line), var(--line)) content-box top / 100% 1px no-repeat; }
+.sc-section + .sc-section > .sc-wrap { padding-top: 0; }
+.sc-section + .sc-section > .sc-wrap > :first-child { padding-top: clamp(3.125rem, 2.5rem + 1.6vw, 4.125rem); }
+.sc-label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+.sc-h2 {
+  font-size: clamp(1.75rem, 1.5rem + 0.8vw, 2.25rem);   /* 28 → 36px */
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.sc-lead {
+  margin-top: 1rem;
+  max-width: 48rem;
+  font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+.sc-author { margin-top: 1.5rem; max-width: 48rem; }
+.sc-author p { font-size: 1.0625rem; line-height: 1.6; color: var(--ink-2); }
+.sc-author p + p { margin-top: 1rem; }
+
+/* Alternating image-and-text rows (two columns) */
+.sc-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--sc-gap);
+  align-items: center;
+  margin-top: clamp(2rem, 1.6rem + 1.25vw, 2.875rem);
+}
+.sc-row--flip > .sc-fig { order: 2; }
+.sc-fig { margin: 0; min-width: 0; }
+.sc-fig .media { aspect-ratio: 4 / 3; max-height: 420px; width: 100%; }
+.sc-fig figcaption { margin-top: 0.6rem; font-size: 0.8125rem; line-height: 1.5; color: var(--muted); }
+.sc-text { min-width: 0; }
+.sc-text h3 {
+  font-size: clamp(1.25rem, 1.15rem + 0.35vw, 1.4375rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.9rem;
+}
+.sc-text p { font-size: 1.0625rem; line-height: 1.6; color: var(--ink-2); }
+.sc-text p + p { margin-top: 0.9rem; }
+.sc-text .sc-small { font-size: 0.875rem; color: var(--muted); }
+
+/* Compact tag list (conditions, knowledge) */
+.sc-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.1rem; }
+.sc-tags li {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--line-strong);
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  color: var(--ink-2);
+  background: var(--surface);
+}
+.sc-text .sc-subhead {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.sc-text .sc-subhead + p { margin-top: 0.6rem; }
+.sc-text .sc-subhead + .sc-tags { margin-top: 0.75rem; }
+
+/* Portrait drawing (the finished map): shown whole, not cropped */
+.sc-fig--tall .media { aspect-ratio: 4 / 5; max-height: 560px; background: var(--bg-alt); }
+
+/* Field records: a compact strip of thumbnails (select to enlarge) */
+.sc-records { margin-top: clamp(2rem, 1.6rem + 1.25vw, 2.875rem); padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.sc-records__label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+.sc-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.sc-thumb { margin: 0; min-width: 0; }
+.sc-thumb .media { aspect-ratio: 4 / 5; max-height: 320px; width: 100%; }
+.sc-thumb figcaption { margin-top: 0.5rem; font-size: 0.8125rem; line-height: 1.45; color: var(--muted); }
+
+/* Skills: three columns */
+.sc-skills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem var(--sc-gap);
+  margin-top: clamp(1.75rem, 1.25rem + 1.25vw, 2.5rem);
+}
+.sc-skills h3 {
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.35;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--ink);
+}
+.sc-skills li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+/* Empty photo slot: a quiet labelled frame until the photo is uploaded */
+.sc .media--slot.is-missing { background: var(--bg-alt); }
+.sc .media--slot.is-missing::after {
+  content: attr(data-label);
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Responsive ------------------------------------------------------------ */
+@media (min-width: 900px) {
+  .sc-title { white-space: nowrap; }   /* keep the title on one line on desktop */
+}
+@media (max-width: 960px) {
+  .sc-meta { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sc-meta > div:nth-child(4) { padding-left: 0; border-left: 0; }
+  .sc-meta > div:nth-child(n+4) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 760px) {
+  .sc-row, .sc-skills { grid-template-columns: minmax(0, 1fr); }
+  .sc-row { gap: 1.5rem; }
+  .sc-row--flip > .sc-fig { order: 0; }
+  .sc-fig .media { aspect-ratio: 3 / 2; }
+  .sc-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sc-meta > div:nth-child(n) { padding: 0.8rem 0.75rem 0.8rem 0; border-left: 0; border-top: 1px solid var(--line); }
+  .sc-meta > div:nth-child(-n+2) { border-top: 0; }
+  .sc-meta > div:nth-child(even) { padding-left: 0.75rem; border-left: 1px solid var(--line); }
+  .sc-cover .media { aspect-ratio: 3 / 2; }
+  .sc-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sc-fig--tall .media { aspect-ratio: 3 / 4; max-height: none; }
+}
+
+/* Lightbox: give the stage a definite row so tall portrait images
+   (e.g. the topographic map) fit the screen instead of being cut off. */
+body[data-entry="survey-camp"] .lightbox__stage {
+  grid-template-rows: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+}
+body[data-entry="survey-camp"] .lightbox__stage img { justify-self: center; align-self: center; }
+body[data-entry="survey-camp"] .lightbox__stage.is-actual img { justify-self: start; align-self: start; }

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en-CA" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi-Storey Steel Building Design | Tedrick Babayanarv</title>
+  <meta name="description" content="Two-storey structural steel building designed to CSA S16-24 and NBC 2020 for CIV312 at the University of Toronto: truss redesign, member design, ETABS verification and brace connection design.">
+  <meta name="author" content="Tedrick Babayanarv">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Multi-Storey Steel Building Design | Tedrick Babayanarv">
+  <meta property="og:description" content="Two-storey structural steel building designed to CSA S16-24 and NBC 2020 for CIV312 at the University of Toronto: truss redesign, member design, ETABS verification and brace connection design.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,400&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css?v=20261207-1">
+  <link rel="stylesheet" href="../assets/css/survey-camp.css?v=20261207-1">
+  <link rel="stylesheet" href="../assets/css/steel-building.css?v=20261207-1">
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+  <script src="../assets/js/site-data.js?v=20261207-1" defer></script>
+  <script src="../assets/js/main.js?v=20261207-1" defer></script>
+</head>
+<body id="top" data-root="../" data-entry="steel-building">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Tedrick Babayanarv, home">
+        <span class="brand__name">Tedrick Babayanarv</span>
+        <span class="brand__tag">Civil Engineering<span class="brand__tag-extra"> · University of Toronto</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>Menu</button>
+        <ul class="nav__list" id="nav-menu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../projects.html" aria-current="page">Projects</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../resume.html">Resume</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="sc st">
+      <header class="sc-hero">
+        <div class="sc-wrap">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="../projects.html">Projects &amp; Experiences</a><span aria-hidden="true">/</span><span aria-current="page">Entry 01</span>
+          </nav>
+          <p class="eyebrow">Entry 01 · Collaborative Structural Design</p>
+          <h1 class="sc-title">Multi-Storey Steel Building Design</h1>
+          <p class="sc-sub">Structural Analysis, Steel Member Design &amp; Connection Detailing</p>
+          <dl class="sc-meta">
+            <div><dt>Course</dt><dd>CIV312 — Steel and Timber Design</dd></div>
+            <div><dt>Institution</dt><dd>University of Toronto · Third Year</dd></div>
+            <div><dt>Period</dt><dd>Fall 2026</dd></div>
+            <div><dt>Project type</dt><dd>Collaborative Structural Design</dd></div>
+            <div><dt>Design standards</dt><dd>CSA S16-24 · NBC 2020</dd></div>
+            <div><dt>Software</dt><dd>ETABS · Microsoft Excel · AutoCAD</dd></div>
+          </dl>
+          <figure class="sc-cover">
+            <div class="media media--slot media--contain" data-label="3D structural model"><img src="../assets/img/projects/steel-building/model-geometry-plot.png" alt="Three-dimensional model of the two-storey steel building: columns, beams and girders, braces and the eight-panel roof trusses" fetchpriority="high" decoding="async"></div>
+            <figcaption>Model of the two-storey steel building: columns in black, beams and girders in blue, braces in red and the eight-panel double-angle trusses in green.</figcaption>
+          </figure>
+        </div>
+      </header>
+
+        <section class="sc-section reveal" id="introduction">
+          <div class="sc-wrap">
+            <p class="sc-label">01 — Introduction</p>
+            <h2 class="sc-h2">Project Introduction</h2>
+            <p class="sc-lead">Designing the structural steel system of a two-storey building, from load paths and member sizing to analysis verification and connection detailing.</p>
+            <div class="sc-author">
+              <p>As part of CIV312: Steel and Timber Design, my group was tasked with designing the structural system of a two-storey steel building. The project involved the design of gravity framing, moment-resisting frames, concentrically braced frames and steel connections in accordance with CSA S16-24 and NBC 2020. Unlike previous assignments that focused on the design of individual structural members, this project required us to consider how different structural systems work together within a building.</p>
+              <p>My individual contributions included redesigning the truss configuration, completing detailed member calculations for the patio truss, CBF brace and MRF beam, and developing Excel workbooks for the three framing systems. I also worked on testing and verifying the group’s ETABS model by comparing its results with analytical calculations. In addition, I was responsible for designing the brace-to-gusset connection and producing its corresponding AutoCAD drawing.</p>
+              <p>As someone interested in pursuing structural engineering, this project allowed me to apply much of what I have learned throughout my degree to a more complete structural design. It also helped me understand the importance of verifying software results, evaluating different design alternatives and considering how individual design decisions can affect the overall structure.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="sc-section reveal" id="structural-systems">
+          <div class="sc-wrap">
+            <p class="sc-label">02 — Structural Systems</p>
+            <h2 class="sc-h2">Structural Systems and Project Overview</h2>
+            <p class="sc-lead">A two-storey steel building of three 8.0 m bays (gridlines A–D) by four 7.5 m bays (gridlines 1–5), with Level 2 at 4.0 m and the roof at 7.5 m. Gravity framing carries vertical load, while a moment-resisting frame and a concentrically braced frame resist lateral load in the two principal directions.</p>
+            <div class="sc-row">
+              <figure class="sc-fig"><div class="media media--slot media--contain" data-label="Gravity frame elevation"><img src="../assets/img/projects/steel-building/framing-gravity-gridline-2.jpg?v=20261207-1" alt="Elevation of the gravity frame along gridline 2, with the patio truss between gridlines C and D and a table of governing member forces" loading="lazy" decoding="async"></div><figcaption>Gravity frame, gridline 2: elevation and governing design forces, from the CIV312 group design report. Select to enlarge.</figcaption></figure>
+              <div class="sc-text">
+                <h3>Gravity framing</h3>
+                <p>Roof and floor loads travel from the deck to joists at 2.0 m spacing, then to the W530×82 girders, the columns and the foundations. The patio and equipment roof between gridlines C and D are carried by steel trusses spanning C–D, which deliver their reactions to the framing on line C.</p>
+              </div>
+            </div>
+            <div class="sc-row sc-row--flip">
+              <figure class="sc-fig"><div class="media media--slot media--contain" data-label="CBF elevation"><img src="../assets/img/projects/steel-building/framing-cbf-gridline-5.jpg?v=20261207-1" alt="Elevation of the concentrically braced frame along gridline 5, with diagonal braces in both storeys and a table of governing member forces" loading="lazy" decoding="async"></div><figcaption>Concentrically braced frame, gridline 5: elevation and governing design forces, from the CIV312 group design report. Select to enlarge.</figcaption></figure>
+              <div class="sc-text">
+                <h3>The concentrically braced frame</h3>
+                <p>North–south wind is resisted by the concentrically braced frame on gridline 5. Wind collected over the tributary width is delivered as storey shears at Level 2 and the roof; the diagonal braces carry it to the foundations as axial tension or compression, which keeps the braced bays very stiff.</p>
+              </div>
+            </div>
+            <div class="sc-row">
+              <figure class="sc-fig"><div class="media media--slot media--contain" data-label="MRF elevation"><img src="../assets/img/projects/steel-building/framing-mrf-gridline-c.jpg?v=20261207-1" alt="Elevation of the moment-resisting frame along gridline C, four 7.5 m bays and two storeys, with a table of governing member forces" loading="lazy" decoding="async"></div><figcaption>Moment-resisting frame, gridline C: elevation and governing design forces, from the CIV312 group design report. Select to enlarge.</figcaption></figure>
+              <div class="sc-text">
+                <h3>The moment-resisting frame</h3>
+                <p>East–west wind is resisted by the moment-resisting frame on gridline C, where rigid beam-to-column joints let W410×54 beams and W310×67 columns resist lateral load through combined bending and axial force. The frame's column bases are fixed east–west and pinned north–south; all other column bases are pinned.</p><p>Because line C also supports the equipment-truss reactions, its beams act as beam-columns under gravity and wind together. P-Δ effects and notional loads were not considered, so U<sub>1</sub> = 1.0 in the beam-column checks.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="sc-section reveal" id="truss-redesign">
+          <div class="sc-wrap">
+            <p class="sc-label">03 — Member Design</p>
+            <h2 class="sc-h2">Truss Redesign and Structural Member Design</h2>
+            <p class="sc-lead">The patio and equipment roof trusses were redesigned as an eight-panel Pratt truss with double-angle members, then verified for tension and compression to CSA S16-24.</p>
+            <div class="sc-row">
+              <figure class="sc-fig">
+                <div class="st-diagram">
+                  <svg viewBox="0 0 770 330" role="img" aria-labelledby="truss-svg-title">
+                  <title id="truss-svg-title">Eight-panel Pratt truss: 8.0 m span, 1.0 m depth, panel lengths 1.125 m near the supports and 0.875 m near midspan</title>
+                  <line class="ch" x1="30" y1="74" x2="718.0" y2="74"/>
+                  <line class="ch" x1="126.75" y1="170" x2="621.25" y2="170"/>
+                  <line class="wb" x1="126.75" y1="74" x2="126.75" y2="170"/>
+                  <line class="wb" x1="223.5" y1="74" x2="223.5" y2="170"/>
+                  <line class="wb" x1="298.75" y1="74" x2="298.75" y2="170"/>
+                  <line class="wb" x1="374.0" y1="74" x2="374.0" y2="170"/>
+                  <line class="wb" x1="449.25" y1="74" x2="449.25" y2="170"/>
+                  <line class="wb" x1="524.5" y1="74" x2="524.5" y2="170"/>
+                  <line class="wb" x1="621.25" y1="74" x2="621.25" y2="170"/>
+                  <line class="wb" x1="30" y1="74" x2="126.75" y2="170"/>
+                  <line class="wb" x1="126.75" y1="74" x2="223.5" y2="170"/>
+                  <line class="wb" x1="223.5" y1="74" x2="298.75" y2="170"/>
+                  <line class="wb" x1="298.75" y1="74" x2="374.0" y2="170"/>
+                  <line class="wb" x1="449.25" y1="74" x2="374.0" y2="170"/>
+                  <line class="wb" x1="524.5" y1="74" x2="449.25" y2="170"/>
+                  <line class="wb" x1="621.25" y1="74" x2="524.5" y2="170"/>
+                  <line class="wb" x1="718.0" y1="74" x2="621.25" y2="170"/>
+                  <circle class="nd" cx="30" cy="74" r="3.4"/>
+                  <circle class="nd" cx="126.75" cy="74" r="3.4"/>
+                  <circle class="nd" cx="223.5" cy="74" r="3.4"/>
+                  <circle class="nd" cx="298.75" cy="74" r="3.4"/>
+                  <circle class="nd" cx="374.0" cy="74" r="3.4"/>
+                  <circle class="nd" cx="449.25" cy="74" r="3.4"/>
+                  <circle class="nd" cx="524.5" cy="74" r="3.4"/>
+                  <circle class="nd" cx="621.25" cy="74" r="3.4"/>
+                  <circle class="nd" cx="718.0" cy="74" r="3.4"/>
+                  <circle class="nd" cx="126.75" cy="170" r="3.4"/>
+                  <circle class="nd" cx="223.5" cy="170" r="3.4"/>
+                  <circle class="nd" cx="298.75" cy="170" r="3.4"/>
+                  <circle class="nd" cx="374.0" cy="170" r="3.4"/>
+                  <circle class="nd" cx="449.25" cy="170" r="3.4"/>
+                  <circle class="nd" cx="524.5" cy="170" r="3.4"/>
+                  <circle class="nd" cx="621.25" cy="170" r="3.4"/>
+                  <path class="sp" d="M30 74 l-7 11 h14 z"/>
+                  <path class="sp" d="M718.0 74 l-7 11 h14 z"/>
+                  <path class="ld" d="M30 48 V68 M26.5 63 L30 69 L33.5 63"/>
+                  <path class="ld" d="M126.75 48 V68 M123.25 63 L126.75 69 L130.25 63"/>
+                  <path class="ld" d="M223.5 48 V68 M220.0 63 L223.5 69 L227.0 63"/>
+                  <path class="ld" d="M298.75 48 V68 M295.25 63 L298.75 69 L302.25 63"/>
+                  <path class="ld" d="M374.0 48 V68 M370.5 63 L374.0 69 L377.5 63"/>
+                  <path class="ld" d="M449.25 48 V68 M445.75 63 L449.25 69 L452.75 63"/>
+                  <path class="ld" d="M524.5 48 V68 M521.0 63 L524.5 69 L528.0 63"/>
+                  <path class="ld" d="M621.25 48 V68 M617.75 63 L621.25 69 L624.75 63"/>
+                  <path class="ld" d="M718.0 48 V68 M714.5 63 L718.0 69 L721.5 63"/>
+                  <text class="tx" x="374.0" y="40" text-anchor="middle">Roof load lumped at top-chord nodes</text>
+                  <path class="dm" d="M30 203 V213 M30 208 H126.75 M126.75 203 V213"/>
+                  <text class="tx" x="78.375" y="202" text-anchor="middle">1.125</text>
+                  <path class="dm" d="M126.75 203 V213 M126.75 208 H223.5 M223.5 203 V213"/>
+                  <text class="tx" x="175.125" y="202" text-anchor="middle">1.125</text>
+                  <path class="dm" d="M223.5 203 V213 M223.5 208 H298.75 M298.75 203 V213"/>
+                  <text class="tx" x="261.125" y="202" text-anchor="middle">0.875</text>
+                  <path class="dm" d="M298.75 203 V213 M298.75 208 H374.0 M374.0 203 V213"/>
+                  <text class="tx" x="336.375" y="202" text-anchor="middle">0.875</text>
+                  <path class="dm" d="M374.0 203 V213 M374.0 208 H449.25 M449.25 203 V213"/>
+                  <text class="tx" x="411.625" y="202" text-anchor="middle">0.875</text>
+                  <path class="dm" d="M449.25 203 V213 M449.25 208 H524.5 M524.5 203 V213"/>
+                  <text class="tx" x="486.875" y="202" text-anchor="middle">0.875</text>
+                  <path class="dm" d="M524.5 203 V213 M524.5 208 H621.25 M621.25 203 V213"/>
+                  <text class="tx" x="572.875" y="202" text-anchor="middle">1.125</text>
+                  <path class="dm" d="M621.25 203 V213 M621.25 208 H718.0 M718.0 203 V213"/>
+                  <text class="tx" x="669.625" y="202" text-anchor="middle">1.125</text>
+                  <path class="dm" d="M30 241 V251 M30 246 H718.0 M718.0 241 V251"/>
+                  <text class="tx" x="374.0" y="240" text-anchor="middle">Span 8.0 m · eight panels</text>
+                  <path class="dm" d="M739.0 74 H749.0 M744.0 74 V170 M739.0 170 H749.0"/>
+                  <text class="tx" x="753.0" y="122.0" text-anchor="middle" transform="rotate(90 753.0 122.0)">1.0 m</text>
+                  <text class="tx tx--key" x="30" y="286">Chords 2L64×64×6.4</text>
+                  <text class="tx tx--key" x="718.0" y="286" text-anchor="end">Web members 2L64×64×4.8</text>
+                  </svg>
+                </div>
+                <figcaption>Revised eight-panel Pratt truss, redrawn as a schematic of the geometry in the report’s ETABS truss figure and the member 2 calculation (dimensions in m).</figcaption>
+              </figure>
+              <div class="sc-text">
+                <h3>From the initial design to a revised configuration</h3>
+                <p>The initial truss configuration did not satisfy the required design checks, so the truss was reconfigured rather than simply upsized.</p><p>The revised Pratt truss spans 8.0 m with a 1.0 m depth and eight panels: 1.125 m near the supports and 0.875 m towards midspan. Roof load is lumped at the top-chord nodes by tributary length, and member forces were found by the method of sections. With truss self-weight neglected, as permitted by the project statement for these hand calculations, the top chord carries 247.0 kN in compression and the bottom chord 235.2 kN in tension.</p><p>Double angles were selected for both chords and web members. Compression members were checked for flexural-torsional buckling, which governs over flexural buckling, and tension members for gross-section yielding and net-section fracture at the bolted ends. The bottom chord governs at a utilization of 0.71.</p><p class="sc-subhead">Individual contribution</p><p>Redesign of the patio and equipment roof trusses, and the complete member 2 calculation.</p>
+              </div>
+            </div>
+<div class="st-table-wrap "><table class="st-table">
+                <caption>Redesigned truss members: factored forces, resistances and utilizations</caption>
+                <thead><tr><th scope="col">Member</th><th scope="col">Section</th><th scope="col">Governing check</th><th scope="col">Resistance (kN)</th><th scope="col">Patio truss · force / U</th><th scope="col">Equipment truss · force / U</th></tr></thead>
+                <tbody><tr><td>Top chord</td><td>2L64×64×6.4</td><td>Compression, flexural-torsional buckling</td><td>372.8</td><td>247.0 C · 0.66</td><td>238.1 C · 0.64</td></tr><tr class="is-governing"><td>Bottom chord</td><td>2L64×64×6.4</td><td>Tension, net-section fracture</td><td>332.9</td><td>235.2 T · <strong>0.71</strong></td><td>228.7 T · 0.69</td></tr><tr><td>End diagonal</td><td>2L64×64×4.8</td><td>Tension, net-section fracture</td><td>251.0</td><td>159.7 T · 0.64</td><td>154.9 T · 0.62</td></tr><tr><td>End vertical</td><td>2L64×64×4.8</td><td>Compression, flexural-torsional buckling</td><td>231.5</td><td>106.1 C · 0.46</td><td>102.9 C · 0.44</td></tr></tbody>
+              </table></div>
+<p class="st-note">Patio-truss values are from the member 2 calculation. Equipment-truss values, which add two 18.75 kN factored equipment loads, are from the member 3 calculation completed by another group member using the same sections. Truss self-weight is neglected in both, as permitted by the project statement.</p>
+            <div class="st-block">
+              <h3 class="st-h3">Individual member calculations</h3>
+              <p class="st-intro">Three of the seven required members were designed and documented individually, each with a full step-by-step calculation to CSA S16-24. Members 1, 3, 4 and 7 were completed by other group members.</p>
+              <ul class="st-members">
+              <li class="st-member">
+                <p class="st-member__id">Member 2</p>
+                <h4>Patio truss</h4>
+                <p class="st-member__loc">Line 2, C–D</p>
+                <dl>
+                  <div><dt>Section</dt><dd>Chords 2L64×64×6.4 · webs 2L64×64×4.8</dd></div>
+                  <div><dt>Governs</dt><dd>Bottom-chord net-section fracture</dd></div>
+                </dl>
+                <div class="st-util" role="img" aria-label="Governing utilization 0.71">
+                  <div class="st-util__head"><span>T<sub>f</sub> / T<sub>r</sub> = 235.2 / 332.9</span><strong>0.71</strong></div>
+                  <div class="st-util__bar"><span style="width:71%"></span></div>
+                </div>
+              </li>
+              <li class="st-member">
+                <p class="st-member__id">Member 5</p>
+                <h4>CBF brace</h4>
+                <p class="st-member__loc">5/B–C, storey 1</p>
+                <dl>
+                  <div><dt>Section</dt><dd>W250×67</dd></div>
+                  <div><dt>Governs</dt><dd>Weak-axis compression buckling, KL/r = 175</dd></div>
+                </dl>
+                <div class="st-util" role="img" aria-label="Governing utilization 0.75">
+                  <div class="st-util__head"><span>C<sub>f</sub> / C<sub>r</sub> = 344.2 / 461.6</span><strong>0.75</strong></div>
+                  <div class="st-util__bar"><span style="width:75%"></span></div>
+                </div>
+              </li>
+              <li class="st-member">
+                <p class="st-member__id">Member 6</p>
+                <h4>MRF beam</h4>
+                <p class="st-member__loc">Line C, bay 4–5, Level 2</p>
+                <dl>
+                  <div><dt>Section</dt><dd>W410×54</dd></div>
+                  <div><dt>Governs</dt><dd>Bending with lateral-torsional buckling, L<sub>b</sub> = 2.5 m</dd></div>
+                </dl>
+                <div class="st-util" role="img" aria-label="Governing utilization 0.84">
+                  <div class="st-util__head"><span>M<sub>f</sub> / M<sub>r</sub> = 267.8 / 318</span><strong>0.84</strong></div>
+                  <div class="st-util__bar"><span style="width:84%"></span></div>
+                </div>
+              </li>
+              </ul>
+              <p class="st-note">Bars show the governing demand-to-resistance ratio; the full width of each bar is 1.0.</p>
+            </div>
+            <div class="sc-records">
+              <p class="sc-records__label">Calculation evidence · members 2, 5 and 6</p>
+              <div class="sc-strip" data-gallery>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="Member 2 calculation"><img src="../assets/img/projects/steel-building/calc-member-2-a.png?v=20261207-1" alt="Member 2 patio truss calculation: loads, member forces, section class and slenderness" loading="lazy" decoding="async"></div><figcaption>Member 2 · loads, member forces and slenderness</figcaption></figure>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="Member 2 resistances"><img src="../assets/img/projects/steel-building/calc-member-2-b.png?v=20261207-1" alt="Member 2 patio truss calculation: buckling stress, compressive and tensile resistances and final checks" loading="lazy" decoding="async"></div><figcaption>Member 2 · buckling, resistances and checks</figcaption></figure>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="Member 5 calculation"><img src="../assets/img/projects/steel-building/calc-member-5.png?v=20261207-1" alt="Member 5 brace calculation: wind on line 5, brace forces, slenderness, compression and tension resistance" loading="lazy" decoding="async"></div><figcaption>Member 5 · CBF brace, W250×67</figcaption></figure>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="Member 6 calculation"><img src="../assets/img/projects/steel-building/calc-member-6.png?v=20261207-1" alt="Member 6 beam calculation: design forces, section class, axial and moment resistance and interaction checks" loading="lazy" decoding="async"></div><figcaption>Member 6 · MRF beam, W410×54</figcaption></figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="sc-section reveal" id="analysis">
+          <div class="sc-wrap">
+            <p class="sc-label">04 — Analysis and Verification</p>
+            <h2 class="sc-h2">Structural Analysis and Design Verification</h2>
+            <p class="sc-lead">Excel design workbooks and the ETABS model were used side by side, so that every governing force could be traced to a hand calculation, a workbook check or a numerical model, and differences between them could be explained.</p>
+            <div class="st-split">
+              <div class="sc-text">
+                <h3>Excel design workbooks</h3>
+                <p>Three workbooks, one for each structural system (the gravity frame on gridline 2, the moment-resisting frame on gridline C and the braced frame on gridline 5), carry each design from loads to sections: NBC 2020 load combinations and live-load reduction, frame analysis, member resistances to CSA S16-24, governing load combinations and demand-to-resistance comparisons used to select sections.</p>
+                <p class="sc-subhead">Individual contribution</p><p>Development of the structural design workbooks for all three systems.</p>
+              </div>
+              <div class="sc-text">
+                <h3>ETABS model verification</h3>
+                <p>The ETABS model was developed collaboratively by the group. Individually, the model was updated with the revised truss configuration, tested, and its results were cross-checked against the analytical calculations and the Excel workbooks.</p>
+                <p>Where the methods disagreed, the cause was traced in the model rather than accepted. Three discrepancies were identified and investigated; each would have changed the governing forces had it gone unnoticed.</p>
+                <p class="sc-subhead">Individual contribution</p><p>Updating, testing and cross-checking the group's ETABS model.</p>
+              </div>
+            </div>
+            <figure class="st-wide">
+              <div class="media media--slot media--contain" data-label="ETABS truss elevation"><img src="../assets/img/projects/steel-building/etabs-truss-elevation.png" alt="Elevation of the revised eight-panel Pratt truss in the ETABS model, with dots marking member end releases" loading="lazy" decoding="async"></div>
+              <figcaption>The revised eight-panel truss in the group's ETABS model. The dots show the member end releases assigned in the model, which were reviewed during verification.</figcaption>
+            </figure>
+            <div class="st-pair">
+              <div class="st-table-wrap "><table class="st-table">
+                <caption>Analytical cross-checks of ETABS results</caption>
+                <thead><tr><th scope="col">Member</th><th scope="col">Quantity</th><th scope="col">Analytical (hand calculation)</th><th scope="col">ETABS</th><th scope="col">Agreement</th></tr></thead>
+                <tbody><tr><td>Brace 5/B–C (member 5)</td><td>Storey-1 shear, line 5</td><td>486.8 kN · wind on line 5</td><td>486.9 kN · horizontal component of brace forces</td><td>Within 0.1 kN</td></tr><tr><td>Beam C, bay 4–5 (member 6)</td><td>Design shear V<sub>f</sub></td><td>151.1 kN · statics with truss reactions</td><td>151.1 kN</td><td>Matches</td></tr><tr><td>Patio truss (member 2)</td><td>Bottom-chord tension</td><td>235.2 kN · self-weight neglected</td><td>239.6 kN · self-weight included</td><td>Within 2%</td></tr></tbody>
+              </table></div>
+              <div class="st-table-wrap "><table class="st-table">
+                <caption>Model discrepancies identified during verification</caption>
+                <thead><tr><th scope="col">Discrepancy identified</th><th scope="col">Engineering implication</th></tr></thead>
+                <tbody><tr><td>Patio live load reduced in a governing load combination</td><td>Patio load would be underestimated in that combination, an unconservative result for the members it governs.</td></tr><tr><td>Equipment point loads missing from the equipment roof trusses</td><td>Truss forces and the reactions delivered to line C would be underestimated.</td></tr><tr><td>Torsional releases on truss web members</td><td>Released members can form a mechanism in the model, a potential instability that makes the analysis unreliable.</td></tr></tbody>
+              </table></div>
+            </div>
+<p class="st-note">ETABS brace and beam forces are taken from the member 5 and member 6 calculations, where each was checked by equilibrium before being used in design. The governing design force tables shown with each frame use ETABS results, which include member self-weight, while the hand calculations neglect self-weight, as permitted by the project statement; their values therefore differ, as in the truss row above.</p>
+          </div>
+        </section>
+
+        <section class="sc-section reveal" id="connection">
+          <div class="sc-wrap">
+            <p class="sc-label">05 — Connection Design</p>
+            <h2 class="sc-h2">Steel Connection Design</h2>
+            <p class="sc-lead">Connection C3 joins the storey-1 W250×67 brace on gridline 5 to a gusset plate welded to the beam and column, and carries the maximum storey-1 brace tension.</p>
+            <figure class="st-drawing">
+              <div class="media media--slot media--contain" data-label="C3 connection drawing"><img src="../assets/img/projects/steel-building/c3-connection-drawing.png" alt="AutoCAD drawing of connection C3: elevation at 1:10, bolt and splice plate detail at 1:5, and section A-A at 1:5" loading="lazy" decoding="async"></div>
+              <figcaption>Connection C3, AutoCAD drawing: elevation (1:10), Detail 1 bolt and splice plate layout (1:5) and Section A-A (1:5). Select to enlarge, then use Actual size to read the dimensions. <a href="../assets/docs/steel-building/c3-connection-drawing.pdf" target="_blank" rel="noopener">Open drawing (PDF)</a></figcaption>
+            </figure>
+            <div class="sc-records">
+              <p class="sc-records__label">Drawing details · connection C3</p>
+              <div class="sc-strip st-strip--3" data-gallery>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="C3 elevation"><img src="../assets/img/projects/steel-building/c3-detail-elevation.png?v=20261207-1" alt="Connection C3 elevation at 1:10 showing the brace, gusset plate, beam and column with weld lengths" loading="lazy" decoding="async"></div><figcaption>Elevation 1:10 · gusset welded to beam and column</figcaption></figure>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="C3 Detail 1"><img src="../assets/img/projects/steel-building/c3-detail-bolts.png?v=20261207-1" alt="Connection C3 Detail 1 at 1:5: eight M20 bolts through the splice plates, with gauge, pitch and edge distances" loading="lazy" decoding="async"></div><figcaption>Detail 1 · 1:5 · bolt layout and splice plates</figcaption></figure>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="C3 Section A-A"><img src="../assets/img/projects/steel-building/c3-detail-section.png?v=20261207-1" alt="Connection C3 Section A-A at 1:5 through the brace web, splice plates and bolts" loading="lazy" decoding="async"></div><figcaption>Section A-A · 1:5 · splice plates each side of the web</figcaption></figure>
+              </div>
+            </div>
+            <div class="sc-row st-row--top">
+              <div class="sc-text">
+                <h3>Configuration and governing limit state</h3>
+                <p>The brace web sits in the plane of the gusset and is spliced with an 8 mm plate on each side, joined by eight M20 A325M bearing-type bolts in double shear: four on each side of the joint at 90 mm gauge and 70 mm pitch. The 8 mm gusset is welded to the beam and column with 6 mm fillet welds on both sides.</p>
+                <p>The factored tension of 442.4 kN was resolved into a 395.7 kN horizontal component for the gusset-to-beam weld and a 197.8 kN vertical component for the gusset-to-column weld. Every bolt, plate, brace and weld limit state was checked; block shear of the brace web governs at 548.5 kN, a utilization of 0.81.</p>
+                <p class="sc-subhead">Individual contribution</p><p>Design of connection C3 and its AutoCAD detailing. The beam-to-column (C1) and base plate (C2) connections were completed by other group members.</p>
+              </div>
+              <div class="st-table-wrap st-table-wrap--fit"><table class="st-table">
+                <caption>Connection C3 resistance checks · T<sub>f</sub> = 442.4 kN</caption>
+                <thead><tr><th scope="col">Limit state</th><th scope="col">Element</th><th scope="col">Resistance (kN)</th><th scope="col">U</th></tr></thead>
+                <tbody><tr class="is-governing"><td>Block shear</td><td>Brace web</td><td>548.5</td><td><strong>0.81</strong></td></tr><tr><td>Net-section fracture</td><td>Splice plates</td><td>658.8</td><td>0.67</td></tr><tr><td>Bolt bearing</td><td>Gusset</td><td>691.2</td><td>0.64</td></tr><tr><td>Bolt shear, double shear</td><td>8 M20 A325M</td><td>700.5</td><td>0.63</td></tr><tr><td>Bolt tear-out</td><td>Brace web</td><td>700.5</td><td>0.63</td></tr><tr><td>Bolt bearing</td><td>Brace web</td><td>769.0</td><td>0.58</td></tr><tr><td>Fillet weld to column</td><td>6 mm, both sides × 287</td><td>535.6</td><td>0.37</td></tr><tr><td>Fillet weld to beam</td><td>6 mm, both sides × 617</td><td>1151.4</td><td>0.34</td></tr></tbody>
+              </table></div>
+            </div>
+            <div class="sc-records">
+              <p class="sc-records__label">Calculation evidence · connection C3</p>
+              <div class="sc-strip" data-gallery>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="C3 assumptions and bolt checks"><img src="../assets/img/projects/steel-building/calc-c3-a.png?v=20261207-1" alt="Connection C3 calculation: assumptions, design force components, bolt spacing, bolt shear and bolt bearing" loading="lazy" decoding="async"></div><figcaption>Assumptions, force components, bolt shear and bearing</figcaption></figure>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="C3 plate and brace checks"><img src="../assets/img/projects/steel-building/calc-c3-b.png?v=20261207-1" alt="Connection C3 calculation: gross yield, net-section fracture, block shear, bolt tear-out and fillet weld resistance" loading="lazy" decoding="async"></div><figcaption>Yield, fracture, block shear, tear-out and weld resistance</figcaption></figure>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="C3 welds and capacity"><img src="../assets/img/projects/steel-building/calc-c3-c.png?v=20261207-1" alt="Connection C3 calculation: gusset-to-beam and gusset-to-column weld checks and connection capacity" loading="lazy" decoding="async"></div><figcaption>Gusset welds and connection capacity</figcaption></figure>
+              <figure class="sc-thumb"><div class="media media--slot media--contain" data-label="C3 limit-state summary"><img src="../assets/img/projects/steel-building/calc-c3-limit-states.png?v=20261207-1" alt="Summary table of all connection C3 limit states and utilizations" loading="lazy" decoding="async"></div><figcaption>Summary of limit states</figcaption></figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="sc-section reveal" id="skills">
+          <div class="sc-wrap">
+            <p class="sc-label">06 — Skills</p>
+            <h2 class="sc-h2">Engineering Skills Demonstrated</h2>
+            <div class="sc-skills">
+              <div><h3>Structural Engineering</h3><ul><li>Steel member design</li><li>Gravity and lateral load paths</li><li>Truss analysis and design</li><li>Structural stability and buckling</li><li>Steel connection design</li></ul></div>
+              <div><h3>Engineering Software</h3><ul><li>ETABS structural analysis</li><li>Microsoft Excel design workbooks</li><li>AutoCAD technical detailing</li><li>Analytical and numerical verification</li></ul></div>
+              <div><h3>Professional Engineering Practice</h3><ul><li>Application of engineering design standards</li><li>Engineering judgment</li><li>Design iteration</li><li>Technical documentation</li><li>Collaborative engineering design</li></ul></div>
+            </div>
+          </div>
+        </section>
+
+      <nav class="entry-nav" aria-label="Portfolio entries" data-entry-nav></nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid site-footer__top">
+        <div class="site-footer__cta">
+          <p class="label">Get in touch</p>
+          <a class="footer-email" href="../contact.html" data-site="email">Email address</a>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="../projects.html">Projects &amp; Experiences</a>
+          <a href="../about.html">About</a>
+          <a href="../resume.html">Resume</a>
+          <a href="../contact.html" data-site="linkedin">LinkedIn ↗</a>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© <span data-year>2026</span> Tedrick Babayanarv</span>
+        <span>Civil Engineering · University of Toronto</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
